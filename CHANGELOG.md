@@ -1,0 +1,8 @@
+# Changelog
+
+All notable changes to `ucli` / `ue` will be documented in this file.
+
+## [v0.2.0] - 2026-12-02
+
+- Initial standalone release of `ucli` & `ue` CLI (`open`, `rebuild`, `compile`, `targets`, `generate`, `test`, `cook`, `package`, `plugin compile`, `plugin package`, `fab check`, `doctor`, `engines`, `run`, `completions`, `update`).
+- Added Windows installer (`install.ps1`), uninstaller (`uninstall.ps1`), and automated release script (`release.ps1`).
