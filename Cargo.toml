@@ -1,6 +1,6 @@
-[package]
+﻿[package]
 name = "ucli"
-version = "0.2.0"
+version = "0.2.1"
 edition = "2021"
 license = "GPL-3.0-only"
 description = "Windows-first Unreal Engine CLI to discover engines, launch projects, compile targets, run tests, and package builds/plugins"
