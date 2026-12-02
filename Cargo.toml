@@ -1,0 +1,30 @@
+[package]
+name = "ucli"
+version = "0.2.0"
+edition = "2021"
+description = "Windows-first Unreal Engine CLI to discover engines, launch projects, compile targets, run tests, and package builds/plugins"
+
+[[bin]]
+name = "ucli"
+path = "src/main.rs"
+
+[[bin]]
+name = "ue"
+path = "src/bin/ue.rs"
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+clap_complete = "4.5"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+toml = "0.8"
+dialoguer = "0.11"
+console = "0.15"
+dirs = "5.0"
+zip = { version = "2.2", default-features = false, features = ["deflate"] }
+ureq = { version = "2.10", features = ["json"] }
+self-replace = "1.5"
+semver = "1.0"
+
+[target.'cfg(windows)'.dependencies]
+winreg = "0.52"
